@@ -1,1 +1,26 @@
-{}
+{
+    
+    "R001": {
+        "restaurant_id": "R001",
+        "owner_id": "U002",
+
+        "name": "Spice Route",
+        "cuisine": "Indian",
+
+        "rating": 4.7,
+        "avg_delivery_time": 25,
+
+        "zone_id": "Z3",
+
+        "menu": [
+            {
+                "item_id": "M001",
+                "name": "Paneer Tikka",
+                "price": 220,
+                "veg": true,
+                "category": "Starter"
+            }
+        ]
+    }
+
+}

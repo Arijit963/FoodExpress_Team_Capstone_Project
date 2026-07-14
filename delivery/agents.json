@@ -1,1 +1,11 @@
-{}
+{
+    
+    "A001": {
+        "agent_id": "A001",
+        "name": "Rohit Kumar",
+        "zone_id": "Z3",
+        "rating": 4.8,
+        "is_available": true
+    }
+
+}

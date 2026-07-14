@@ -1,1 +1,30 @@
-{}
+{
+    
+    "U001": {
+        "user_id": "U001",
+        "name": "Aditi Sharma",
+        "email": "aditi@example.com",
+        "password_hash": "hashed_password",
+        "role": "customer"
+    },
+
+    "U002": {
+        "user_id": "U002",
+        "name": "Spice Route Owner",
+        "email": "owner@example.com",
+        "password_hash": "hashed_password",
+        "role": "owner"
+    },
+
+    "A001": {
+        "user_id": "A001",
+        "name": "Rohit Kumar",
+        "email": "agent@example.com",
+        "password_hash": "hashed_password",
+        "role": "agent",
+        "zone_id": "Z3",
+        "is_available": true,
+        "rating": 4.8
+    }
+
+}
