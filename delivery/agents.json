@@ -1,1 +1,9 @@
-{}
+{
+  "A11": {"name": "Priya Singh", "zone_id": "Z1", "rating": 4.5, "is_available": true},
+  "A19": {"name": "Rohit Kumar", "zone_id": "Z3", "rating": 4.8, "is_available": true},
+  "A22": {"name": "Karan Mehta", "zone_id": "Z2", "rating": 4.2, "is_available": false},
+  "A05": {"name": "Sneha Roy", "zone_id": "Z5", "rating": 4.0, "is_available": false},
+  "A30": {"name": "Aman Gupta", "zone_id": "Z6", "rating": 4.6, "is_available": true},
+  "A14": {"name": "Divya Nair", "zone_id": "Z4", "rating": 3.9, "is_available": true},
+  "A08": {"name": "Vikram Rao", "zone_id": "Z7", "rating": 4.9, "is_available": false}
+}
