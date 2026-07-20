@@ -56,5 +56,23 @@
         "avg_delivery_time": 80,
         "zone_id": "ZOO8",
         "menu": []
+    },
+    "R006": {
+        "restaurant_id": "R006",
+        "owner_id": "U006",
+        "name": "bypass dhaba",
+        "cuisine": "multi cuisine",
+        "rating": 4.5,
+        "avg_delivery_time": 45,
+        "zone_id": "Z008",
+        "menu": [
+            {
+                "item_id": "M001",
+                "name": "chowmin",
+                "price": 200.0,
+                "veg": true,
+                "category": "a"
+            }
+        ]
     }
 }

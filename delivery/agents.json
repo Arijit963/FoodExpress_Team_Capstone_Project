@@ -1,11 +1,16 @@
 {
-    
-    "A001": {
-        "agent_id": "A001",
-        "name": "Rohit Kumar",
-        "zone_id": "Z3",
-        "rating": 4.8,
-        "is_available": true
-    }
-
+  "A001": {
+    "agent_id": "A001",
+    "name": "Rohit Kumar",
+    "zone_id": "Z3",
+    "rating": 4.8,
+    "is_available": true
+  },
+  "A002": {
+    "agent_id": "A002",
+    "name": "Rahul",
+    "zone_id": "Z3",
+    "rating": 5.0,
+    "is_available": true
+  }
 }

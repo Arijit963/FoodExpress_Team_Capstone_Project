@@ -36,5 +36,29 @@
         "email": "arijit@example.com",
         "password_hash": "bf42465c713e11f491295a642fa73339ca77f5f2c371c1ae41bcbf243806c9d8",
         "role": "customer"
+    },
+    "U005": {
+        "user_id": "U005",
+        "name": "Arijit",
+        "email": "arijitadhikary@example.com",
+        "password_hash": "075a8552acd5d501fdb9fe6d338c4006644b2bbae3c3ad343e5b806306452cdc",
+        "role": "customer"
+    },
+    "U006": {
+        "user_id": "U006",
+        "name": "DHABA",
+        "email": "dhaba@gmail.com",
+        "password_hash": "8aaf9b32425811483be0af1486556a990442048545ad7abca831e80a6ace48a8",
+        "role": "owner"
+    },
+    "A002": {
+        "user_id": "A002",
+        "name": "Rahul",
+        "email": "rahul@example.com",
+        "password_hash": "94e7cdaa1a719f49d8cbba771b6aff960ff44efbd6101e4341a2726b31ce0103",
+        "role": "agent",
+        "zone_id": "Z3",
+        "is_available": true,
+        "rating": 5.0
     }
 }

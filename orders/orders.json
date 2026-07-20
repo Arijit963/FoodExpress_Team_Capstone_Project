@@ -36,5 +36,24 @@
                 "time": "2026-07-20 20:20:50"
             }
         ]
+    },
+    "OD003": {
+        "order_id": "OD003",
+        "customer_id": "U005",
+        "restaurant_id": "R001",
+        "items": [
+            {
+                "item_id": "M001",
+                "quantity": 4
+            }
+        ],
+        "total_amount": 880.0,
+        "agent_id": "",
+        "status_history": [
+            {
+                "status": "Placed",
+                "time": "2026-07-20 21:05:06"
+            }
+        ]
     }
 }
