@@ -1,17 +1,12 @@
 {
-    
     "R001": {
         "restaurant_id": "R001",
         "owner_id": "U002",
-
         "name": "Spice Route",
         "cuisine": "Indian",
-
         "rating": 4.7,
         "avg_delivery_time": 25,
-
         "zone_id": "Z3",
-
         "menu": [
             {
                 "item_id": "M001",
@@ -21,6 +16,45 @@
                 "category": "Starter"
             }
         ]
+    },
+    "R002": {
+        "restaurant_id": "R002",
+        "owner_id": "U002",
+        "name": "Spice Route",
+        "cuisine": "Indian",
+        "rating": 4.7,
+        "avg_delivery_time": 25,
+        "zone_id": "Z3",
+        "menu": []
+    },
+    "R003": {
+        "restaurant_id": "R003",
+        "owner_id": "U002",
+        "name": "Spice Route",
+        "cuisine": "Indian",
+        "rating": 4.7,
+        "avg_delivery_time": 25,
+        "zone_id": "Z3",
+        "menu": []
+    },
+    "R004": {
+        "restaurant_id": "R004",
+        "owner_id": "R011",
+        "name": "DADA BOUDI",
+        "cuisine": "INDIAN",
+        "rating": 4.8,
+        "avg_delivery_time": 30,
+        "zone_id": "Z002",
+        "menu": []
+    },
+    "R005": {
+        "restaurant_id": "R005",
+        "owner_id": "R005",
+        "name": "ABC",
+        "cuisine": "CHINESE",
+        "rating": 2.0,
+        "avg_delivery_time": 80,
+        "zone_id": "ZOO8",
+        "menu": []
     }
-
 }

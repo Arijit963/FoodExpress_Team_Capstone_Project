@@ -1,5 +1,4 @@
 {
-    
     "U001": {
         "user_id": "U001",
         "name": "Aditi Sharma",
@@ -7,7 +6,6 @@
         "password_hash": "hashed_password",
         "role": "customer"
     },
-
     "U002": {
         "user_id": "U002",
         "name": "Spice Route Owner",
@@ -15,7 +13,6 @@
         "password_hash": "hashed_password",
         "role": "owner"
     },
-
     "A001": {
         "user_id": "A001",
         "name": "Rohit Kumar",
@@ -25,6 +22,19 @@
         "zone_id": "Z3",
         "is_available": true,
         "rating": 4.8
+    },
+    "U003": {
+        "user_id": "U003",
+        "name": "Temp User",
+        "email": "temp@example.com",
+        "password_hash": "fcb773461e708a774e53b469e7141b1b740574aad5b43419468e41950f09222d",
+        "role": "customer"
+    },
+    "U004": {
+        "user_id": "U004",
+        "name": "Arijit",
+        "email": "arijit@example.com",
+        "password_hash": "bf42465c713e11f491295a642fa73339ca77f5f2c371c1ae41bcbf243806c9d8",
+        "role": "customer"
     }
-
 }

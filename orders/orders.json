@@ -1,28 +1,40 @@
 {
-    
     "OD001": {
         "order_id": "OD001",
-
         "customer_id": "U001",
         "restaurant_id": "R001",
-
         "items": [
             {
                 "item_id": "M001",
                 "quantity": 2
             }
         ],
-
-        "total_amount": 440,
-
+        "total_amount": 440.0,
         "agent_id": "A001",
-
         "status_history": [
             {
                 "status": "Placed",
                 "time": "2026-07-14 10:30"
             }
         ]
+    },
+    "OD002": {
+        "order_id": "OD002",
+        "customer_id": "U001",
+        "restaurant_id": "R001",
+        "items": [
+            {
+                "item_id": "B1",
+                "quantity": 2
+            }
+        ],
+        "total_amount": 240.0,
+        "agent_id": "",
+        "status_history": [
+            {
+                "status": "Placed",
+                "time": "2026-07-20 20:20:50"
+            }
+        ]
     }
-
 }
